@@ -1,63 +1,115 @@
-# Hi, I'm Christian
+<div align="center">
 
-I'm a software engineer in Italy. I build web products and real-time 3D, and my work is on [chri.dev](https://chri.dev).
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · christianstamati</sub></p>
+<h1>Christian Stamati</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Italy · Building at Clover Orthopedics</sub></p>
+<p><a href="https://github.com/christianstamati">GitHub</a> &nbsp;·&nbsp; <a href="https://chri.dev">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/48362853?u=6964cebac785ab5bf68111f68469ca7cd8ff5d91&amp;v=4" width="180" alt="Christian Stamati GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-Right now I'm at [Clover Next](https://cloverorthopedics.com/en/home-en/), building a cloud-based clinical platform for musculoskeletal care.
-Before that I spent six years at [WE WEAR](https://wewear.tech/en) on 3D configurators and size technology for digital fashion.
+<h2>What teams can evaluate quickly</h2>
 
-## Selected projects
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · CSS · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>7 repositories · 2 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>272 contributions · 35 active days</p></td>
+</tr>
+</table>
 
-**[WE3D Configurator](https://chri.dev/projects/3d-configurator).** A no-code platform for building and publishing interactive 3D
-experiences. Teams set up materials, variants and decals in a Three.js editor and publish without waiting on an engineer.
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-**[SizeFlow Widget](https://chri.dev/projects/size-flow).** Suggests a size from the shopper's height, weight and age, right on the
-product page. It's a Web Component built with Lit, so it installs on any store whatever platform it runs on.
+<h2>Proof at a glance</h2>
 
-**[Modesto Bertotto](https://chri.dev/projects/modesto-bertotto).** A wedding suit configurator. Unreal Engine renders the fabric
-on a server and pixel-streams it to a Next.js frontend.
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>7</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>272</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-**[HRX](https://chri.dev/projects/hrx).** A made-to-order race suit configurator with sponsors, flags and lettering, priced as you
-place them. I built the Unreal Engine side and the WebSocket API that carries each choice into the scene.
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=christianstamati"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=christianstamati&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48362853%3Fu%3D6964cebac785ab5bf68111f68469ca7cd8ff5d91%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=christianstamati&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48362853%3Fu%3D6964cebac785ab5bf68111f68469ca7cd8ff5d91%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Christian Stamati GitHub proof metrics" />
+</picture></a>
+</p>
 
-## Tech stack
+<h2>Selected work</h2>
 
-**Frontend**
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=christianstamati&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48362853%3Fu%3D6964cebac785ab5bf68111f68469ca7cd8ff5d91%26v%3D4&repos=christianstamati%2Fconvex-errors%2Cchristianstamati%2Falchemy-getting-started%2Cchristianstamati%2Ftanstack-convex%2Cchristianstamati%2Fconvex-s3&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=christianstamati&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48362853%3Fu%3D6964cebac785ab5bf68111f68469ca7cd8ff5d91%26v%3D4&repos=christianstamati%2Fconvex-errors%2Cchristianstamati%2Falchemy-getting-started%2Cchristianstamati%2Ftanstack-convex%2Cchristianstamati%2Fconvex-s3&v=recruiter-projects-1&mode=dark" width="100%" alt="Christian Stamati selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/christianstamati/convex-errors">convex-errors</a></h3>
+<p>One consistent, typed way to define, throw, catch, show and translate errors in Convex apps.</p>
+<p><sub>TypeScript · ⭐ 2 · 🍴 0</sub></p>
+<p><a href="https://github.com/christianstamati/convex-errors">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TanStack](https://img.shields.io/badge/TanStack_Start-FF4154?style=flat-square&logo=reactquery&logoColor=white)
-![Lit](https://img.shields.io/badge/Lit-324FFF?style=flat-square&logo=lit&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/christianstamati/alchemy-getting-started">alchemy-getting-started</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/christianstamati/tanstack-convex">tanstack-convex</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/christianstamati/convex-s3">convex-s3</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-**Creative tech**
+<h2>Technical toolkit</h2>
 
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-000000?style=flat-square&logo=react&logoColor=61DAFB)
-![WebGPU](https://img.shields.io/badge/WebGPU-005A9C?style=flat-square&logo=webgpu&logoColor=white)
-![TSL Shaders](https://img.shields.io/badge/TSL_Shaders-1A1A1A?style=flat-square)
-![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=christianstamati&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48362853%3Fu%3D6964cebac785ab5bf68111f68469ca7cd8ff5d91%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=christianstamati&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48362853%3Fu%3D6964cebac785ab5bf68111f68469ca7cd8ff5d91%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Christian Stamati technology stack" />
+</picture>
+</p>
 
-**Backend & data**
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>95% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>Shell</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>0% of public code</sub></td>
+</tr>
+</table>
 
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Convex](https://img.shields.io/badge/Convex-EE342F?style=flat-square&logo=convex&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
-![Payload CMS](https://img.shields.io/badge/Payload_CMS-000000?style=flat-square&logo=payloadcms&logoColor=white)
-![Better Auth](https://img.shields.io/badge/Better_Auth-000000?style=flat-square&logo=betterauth&logoColor=white)
+<h2>Consistency signal</h2>
 
-**Design & 3D**
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=christianstamati&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48362853%3Fu%3D6964cebac785ab5bf68111f68469ca7cd8ff5d91%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=christianstamati&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48362853%3Fu%3D6964cebac785ab5bf68111f68469ca7cd8ff5d91%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Christian Stamati contribution activity" />
+</picture>
+</p>
 
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+<hr />
 
-## Contact
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/christianstamati">GitHub</a><br /><a href="https://chri.dev">Website</a></td>
+</tr>
+</table>
 
-Open to interesting problems in product engineering or real-time 3D. Email is the fastest way to reach me.
-
-- [chri.dev](https://chri.dev)
-- [hello@chri.dev](mailto:hello@chri.dev)
-- [LinkedIn](https://linkedin.com/in/christianstamati)
+<p align="center"><sub>Christian Stamati · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=christianstamati">GitSkins</a></sub></p>
